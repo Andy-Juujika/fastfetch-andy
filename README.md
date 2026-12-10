@@ -1,1 +1,1 @@
-# fastfetch-andy-fastfetch
+# fastfetch-andy
